@@ -37,7 +37,12 @@ natural-writing/
 
 ## Installation
 
-1. Download and extract `natural-writing-skill.zip`.
+1. Clone this repository:
+
+   ```bash
+   git clone https://github.com/thedirtyastro/natural-writing.git
+   ```
+
 2. Copy the `natural-writing/` folder into the skills directory used by your AI agent.
 3. Make sure the agent can read `SKILL.md`.
 4. Configure the agent to load this skill for writing-related tasks.
